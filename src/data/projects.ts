@@ -2,6 +2,26 @@ import type { ProjectItem } from '@/types/project';
 
 export const projectList: ProjectItem[] = [
   {
+    name: 'Verso',
+    description: {
+      text: 'A resume editor for creating tailored resumes from a shared career profile and exporting them as PDFs in the browser.',
+    },
+    imageSrc: '/proj-verso.jpg',
+    imageAlt: 'Screenshot of the Verso resume editor',
+    url: 'https://douglasyabuki-verso.vercel.app/',
+    gitUrl: 'https://github.com/douglasyabuki/verso',
+    techs: [
+      'html5',
+      'tailwindcss',
+      'typescript',
+      'react',
+      'nextjs',
+      'prisma',
+      'postgresql',
+      'latex',
+    ],
+  },
+  {
     name: 'Flow Mapper',
     description: {
       text: 'An interactive architecture diagram tool for mapping system flows, connecting services, and presenting scenarios step by step.',
